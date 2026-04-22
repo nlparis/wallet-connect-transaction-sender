@@ -1,13 +1,23 @@
-# WalletConnect v2 Examples
+# Smart Sessions Demo
 
-Catalogue of various wallet and dapp examples implementing WalletConnect's **SDKs and APIs**. Each example contains its own README with further instructions and explanations.
+This repository is trimmed to a single project:
 
-### Wallets
+- `smart-sessions-demo`
 
-- [React Wallet v2](https://github.com/reown-com/web-examples/tree/main/advanced/wallets/react-wallet-v2)
+## Run locally
 
-### dApps
+```bash
+cd smart-sessions-demo
+yarn
+yarn dev
+```
 
-- [React dApp v2](https://github.com/reown-com/web-examples/tree/main/advanced/dapps/react-dapp-v2)
-- [Chain Abstraction Demo](https://github.com/reown-com/web-examples/tree/main/advanced/dapps/chain-abstraction-demo)
-- [Smart Sessions Demo](https://github.com/reown-com/web-examples/tree/main/advanced/dapps/smart-sessions-demo)
+UI runs on `http://localhost:3050`.
+
+To run the local companion server:
+
+```bash
+yarn dev:server
+```
+
+Server runs on `http://localhost:3051`.
